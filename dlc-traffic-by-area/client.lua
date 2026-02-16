@@ -10,7 +10,6 @@ local function getZoneCars(zoneName)
   return Config.DefaultZoneCars
 end
 
--- Returns true if spawn at (sx,sy,sz) is behind or to the side of the player (not in front).
 local function isSpawnNotInFront(px, py, sx, sy, ped)
   if not Config.AvoidSpawnInFront then return true end
   local h = GetEntityHeading(ped) * (math.pi / 180.0)
@@ -24,7 +23,6 @@ local function isSpawnNotInFront(px, py, sx, sy, ped)
   return dot <= 0.25
 end
 
--- Returns true if no vehicle is within radius of (sx, sy, sz).
 local function isSpawnClear(sx, sy, sz)
   local r = (type(Config.MinClearRadius) == "number" and Config.MinClearRadius > 0) and Config.MinClearRadius or 12.0
   local closest = GetClosestVehicle(sx, sy, sz, r, 0, 0)
@@ -173,3 +171,4 @@ AddEventHandler("onResourceStop", function(name)
   end
   spawnedVehicles = {}
 end)
+
