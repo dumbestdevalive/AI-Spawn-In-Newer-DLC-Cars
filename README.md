@@ -1,6 +1,6 @@
 # DLC Traffic by Area
 
-Spawns AI drivers in **Hao's Special Works** and **newer DLC** cars (and addons). The car model is **randomized by zone**: each area uses its own list of vehicles, so traffic feels different in the city, desert, airport, etc.
+Spawns AI drivers in **Hao's Special Works** and **newer DLC** cars (addons are also supported via config). The car model is **randomized by zone**: each area uses its own list of vehicles, so traffic feels different in the city, desert, airport, etc.
 
 ## Features
 
@@ -33,3 +33,4 @@ Zone names can be looked up in the [FiveM zone reference](https://docs.fivem.net
 ## Dependencies
 
 None.
+
